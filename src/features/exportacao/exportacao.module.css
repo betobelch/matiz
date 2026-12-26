@@ -1,0 +1,70 @@
+.grade {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 20px;
+}
+.formatos {
+  display: grid;
+  align-content: start;
+}
+.formatos label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 36px;
+  border-top: 1px solid var(--linha);
+  cursor: pointer;
+}
+.formatos input,
+.p3 input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--tinta);
+}
+.formatos label:has(:checked) {
+  font-weight: 600;
+}
+.saida {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.barra .mono {
+  margin-right: auto;
+}
+.explica {
+  color: var(--tinta-2);
+}
+.p3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.codigo {
+  height: min(52dvh, 460px);
+  margin: 0;
+  padding: 12px 14px;
+  overflow: auto;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
+  background: var(--papel);
+  font-size: 12px;
+  line-height: 1.55;
+  tab-size: 2;
+}
+@media (max-width: 640px) {
+  .grade {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .formatos {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 12px;
+  }
+}
