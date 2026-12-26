@@ -1,0 +1,77 @@
+.salvar {
+  display: flex;
+  align-items: end;
+  gap: 8px;
+  padding-bottom: 18px;
+}
+.salvar label {
+  flex: 1;
+  display: grid;
+  gap: 4px;
+}
+.salvar input {
+  height: 32px;
+  padding: 0 9px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--folha);
+}
+.lista li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 12px;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid var(--linha);
+}
+.fita {
+  display: flex;
+  width: 100%;
+  height: 14px;
+  grid-column: 1 / -1;
+}
+.fita span {
+  flex: 1;
+}
+.nome {
+  font-weight: 600;
+}
+.nota {
+  color: var(--tinta-2);
+  font-size: 13px;
+}
+.botoes {
+  display: flex;
+  gap: 6px;
+}
+.atalhos {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 20px;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+.atalhos dt {
+  display: flex;
+  gap: 4px;
+}
+kbd {
+  min-width: 22px;
+  padding: 1px 6px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--papel);
+  font: 500 12px var(--mono);
+  text-align: center;
+}
+.caixa {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+.caixa input {
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
+  accent-color: var(--tinta);
+}
