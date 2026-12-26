@@ -1,0 +1,132 @@
+.app {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100dvh;
+}
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 20px;
+  border-bottom: 1px solid var(--linha);
+}
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 6px;
+  font-size: 17px;
+  font-weight: 650;
+}
+.nome {
+  width: 190px;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: var(--canto);
+  background: transparent;
+}
+.nome:hover,
+.nome:focus {
+  border-color: var(--linha-forte);
+}
+.espaco {
+  flex: 1;
+}
+.visao {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.visao select {
+  height: 32px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--folha);
+}
+.area {
+  display: grid;
+  grid-template-columns: minmax(440px, 5fr) minmax(0, 7fr);
+  min-height: 0;
+}
+.escalas {
+  overflow-y: auto;
+  border-right: 1px solid var(--linha);
+}
+.resultado {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-height: 0;
+  min-width: 0;
+}
+.abas {
+  display: flex;
+  padding: 0 20px;
+  gap: 22px;
+  border-bottom: 1px solid var(--linha);
+}
+.aba {
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--tinta-2);
+  font-weight: 500;
+}
+.aba:hover,
+.aba[aria-selected='true'] {
+  color: var(--tinta);
+}
+.aba[aria-selected='true'] {
+  border-bottom-color: var(--tinta);
+}
+.conteudo {
+  overflow-y: auto;
+  min-width: 0;
+}
+.aviso {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  translate: -50% 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: min(560px, calc(100vw - 24px));
+  padding: 6px 6px 6px 14px;
+  border: 0;
+  border-radius: var(--canto);
+  background: var(--tinta);
+  color: var(--papel);
+}
+.aviso button:hover:not(:disabled) {
+  background: var(--tinta-2);
+}
+.aviso :focus-visible {
+  outline-color: var(--papel);
+}
+@media (max-width: 999px) {
+  .app {
+    height: auto;
+    min-height: 100dvh;
+  }
+  .area {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .escalas {
+    border-right: 0;
+  }
+  .topo {
+    padding: 9px 12px;
+  }
+  .espaco {
+    display: none;
+  }
+  .nome {
+    flex: 1;
+    min-width: 120px;
+  }
+}
