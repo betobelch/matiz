@@ -1,0 +1,120 @@
+.painel {
+  padding: 18px 20px 40px;
+}
+.titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.item {
+  padding: 10px 0 12px;
+  border-top: 1px solid var(--linha);
+}
+.cabeca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 28px;
+  margin-bottom: 6px;
+}
+.abrir {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 4px 2px 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+}
+.abrir svg {
+  transition: transform var(--rapido);
+}
+.abrir[aria-expanded='true'] svg {
+  transform: rotate(90deg);
+}
+.nota {
+  color: var(--tinta-2);
+  font-size: 13px;
+}
+.nota:last-child {
+  margin-left: auto;
+}
+.leque {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(86px, 1fr));
+  gap: 6px;
+}
+.simulavel {
+  filter: var(--filtro, none);
+}
+.ajustes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px 24px;
+  margin-top: 18px;
+}
+.coluna {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  align-content: start;
+}
+.campo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+}
+.lista {
+  height: 34px;
+  padding: 0 8px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--folha);
+}
+.caixa {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+.caixa input {
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
+  accent-color: var(--tinta);
+}
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tom {
+  margin-top: 12px;
+  padding: 14px;
+  border: 1px solid var(--tinta);
+  border-radius: var(--canto);
+  background: var(--folha);
+  display: grid;
+  gap: 12px;
+}
+.tom header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.colunas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.aviso {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+.adicionar {
+  border-top: 1px solid var(--linha);
+  padding-top: 14px;
+}
