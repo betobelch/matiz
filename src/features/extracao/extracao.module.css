@@ -1,0 +1,44 @@
+.soltar {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 28px 20px;
+  border: 1px dashed var(--linha-forte);
+  border-radius: var(--canto);
+  text-align: center;
+}
+.soltar[data-sobre] {
+  border-color: var(--tinta);
+  background: var(--papel);
+}
+.soltar input {
+  max-width: 100%;
+}
+.nota {
+  color: var(--tinta-2);
+}
+.cores {
+  margin-top: 18px;
+  display: grid;
+  gap: 8px;
+}
+.cor {
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  border-top: 1px solid var(--linha);
+  padding-top: 8px;
+}
+.mancha {
+  height: 44px;
+}
+.cor select {
+  height: 32px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--folha);
+}
+.erro {
+  margin-top: 12px;
+}
