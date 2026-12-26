@@ -1,0 +1,46 @@
+.campo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+}
+.linha {
+  display: flex;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--folha);
+}
+.linha:focus-within {
+  outline: 2px solid var(--tinta);
+  outline-offset: 1px;
+}
+.linha[data-erro] {
+  border-style: dashed;
+  border-color: var(--tinta);
+}
+.cor {
+  flex: none;
+  width: 34px;
+  margin: 3px;
+}
+.entrada {
+  flex: 1;
+  min-width: 0;
+  height: 34px;
+  padding: 0 8px;
+  border: 0;
+  background: transparent;
+  font: 500 13px var(--mono);
+  outline: none;
+}
+.formato {
+  border: 0;
+  border-left: 1px solid var(--linha);
+  padding: 0 6px;
+  background: transparent;
+}
+.formato option {
+  background: var(--folha);
+}
+.erro {
+  font-size: 13px;
+}

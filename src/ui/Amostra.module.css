@@ -1,0 +1,45 @@
+.cartao {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
+  background: var(--folha);
+  text-align: left;
+  overflow: hidden;
+}
+.cartao:hover {
+  border-color: var(--linha-forte);
+}
+.cartao[aria-pressed='true'] {
+  border-color: var(--tinta);
+  box-shadow: inset 0 0 0 1px var(--tinta);
+}
+.cor {
+  height: 76px;
+  margin: 1px;
+  transition: background-color var(--rapido);
+}
+.legenda {
+  display: block;
+  padding: 6px 7px 7px;
+  font: 400 11px/1.45 var(--mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+.tom {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 12px;
+}
+.nota {
+  font-weight: 400;
+  font-size: 11px;
+  color: var(--tinta-2);
+}
+.oklch {
+  color: var(--tinta-2);
+}

@@ -1,0 +1,43 @@
+.tira {
+  display: flex;
+  height: 48px;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
+  overflow: hidden;
+}
+.tom {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0 0 5px 6px;
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  overflow: hidden;
+  font: 400 11px/1.35 var(--mono);
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  text-align: left;
+  transition:
+    flex-grow var(--rapido),
+    background-color var(--rapido);
+}
+.codigo {
+  display: none;
+}
+.tom:hover,
+.tom:focus-visible {
+  flex-grow: 2.6;
+}
+.tom:hover .codigo,
+.tom:focus-visible .codigo {
+  display: block;
+}
+.tira:has(:focus-visible) .tom:hover:not(:focus-visible) {
+  flex-grow: 1;
+}
+.tom:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}

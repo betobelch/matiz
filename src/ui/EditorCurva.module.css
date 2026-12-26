@@ -1,0 +1,48 @@
+.editor {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
+  background: var(--folha);
+  touch-action: none;
+}
+.grade {
+  stroke: var(--linha);
+  stroke-width: 1;
+}
+.curva {
+  fill: none;
+  stroke: var(--tinta);
+  stroke-width: 1.5;
+}
+.padrao {
+  fill: none;
+  stroke: var(--linha-forte);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+.ponto {
+  cursor: ns-resize;
+  outline: none;
+}
+.alvo {
+  fill: transparent;
+}
+.marca {
+  fill: var(--folha);
+  stroke: var(--tinta);
+  stroke-width: 1.5;
+}
+.ponto:hover .marca {
+  fill: var(--tinta);
+}
+.ponto:focus-visible .marca {
+  fill: var(--tinta);
+  stroke-width: 5;
+  paint-order: stroke;
+}
+.eixo {
+  fill: var(--tinta-2);
+  font: 10px var(--mono);
+}

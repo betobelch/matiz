@@ -1,0 +1,38 @@
+.grupo {
+  display: inline-flex;
+  max-width: 100%;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  overflow-x: auto;
+}
+.opcao {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 30px;
+  padding: 0 11px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.opcao + .opcao {
+  border-left: 1px solid var(--linha-forte);
+}
+.opcao:hover {
+  background: var(--linha);
+}
+.opcao input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.opcao:has(:checked) {
+  background: var(--tinta);
+  color: var(--papel);
+}
+.opcao:has(:focus-visible) {
+  outline: 2px solid var(--tinta);
+  outline-offset: -4px;
+  outline-color: currentColor;
+}

@@ -1,0 +1,29 @@
+.dialogo {
+  width: min(var(--largura, 640px), calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 1px solid var(--tinta);
+  border-radius: var(--canto);
+  background: var(--folha);
+  color: var(--tinta);
+  overflow: hidden;
+}
+.dialogo[open] {
+  display: flex;
+  flex-direction: column;
+}
+.dialogo::backdrop {
+  background: rgb(26 26 24 / 0.45);
+}
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 10px 10px 20px;
+  border-bottom: 1px solid var(--linha);
+}
+.corpo {
+  padding: 20px;
+  overflow: auto;
+}
