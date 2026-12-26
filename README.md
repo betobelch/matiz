@@ -8,6 +8,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+[![CI](https://github.com/betobelch/matiz/actions/workflows/ci.yml/badge.svg)](https://github.com/betobelch/matiz/actions/workflows/ci.yml)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue?style=flat-square)](LICENSE)
 
 🇧🇷 Português · [🇺🇸 English](README.en.md)
@@ -121,7 +122,6 @@ Medido em 26/12/2026 num notebook com Core i5-11400H e Chrome 159. Os quadros v�
 - Sem percepção de cor (acromatopsia), cores de estado podem se confundir. A ferramenta avisa; use também ícone ou texto.
 - As paletas salvas ficam só naquele navegador.
 - A interface está em português.
-- A integração contínua está escrita, mas ainda não foi ativada neste repositório.
 
 **Próximas versões:** plugin do Figma, escalas de tipografia e espaçamento, e edição em conjunto.
 

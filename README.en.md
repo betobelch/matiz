@@ -8,6 +8,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+[![CI](https://github.com/betobelch/matiz/actions/workflows/ci.yml/badge.svg)](https://github.com/betobelch/matiz/actions/workflows/ci.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
 [🇧🇷 Português](README.md) · 🇺🇸 English
@@ -121,7 +122,6 @@ Measured on December 26, 2026, on a laptop with a Core i5-11400H and Chrome 159.
 - With no color perception (achromatopsia), state colors may look alike. The tool warns you; use an icon or text as well.
 - Saved palettes stay in that browser only.
 - The interface is in Portuguese.
-- Continuous integration is written but not yet enabled in this repository.
 
 **Next versions:** Figma plugin, typography and spacing scales, and collaborative editing.
 
