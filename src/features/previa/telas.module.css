@@ -1,0 +1,252 @@
+.peca {
+  background-color: var(--f, transparent);
+  color: var(--t, inherit);
+  border-color: var(--b, currentColor);
+  fill: var(--f, none);
+  stroke: var(--b, none);
+  cursor: pointer;
+}
+.peca[data-inspecionada] {
+  outline: 2px dashed var(--mz-texto-principal);
+  outline-offset: 2px;
+}
+.tela {
+  container-type: inline-size;
+  display: grid;
+  min-height: 100%;
+  font-size: 14px;
+}
+.botao {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-align: center;
+}
+.acao:hover {
+  background-color: var(--mz-acao-hover);
+}
+.acao:active {
+  background-color: var(--mz-acao-ativa);
+}
+.selo {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 12.5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Painel administrativo */
+.painel {
+  display: grid;
+  grid-template-columns: 158px 1fr;
+  min-height: 520px;
+}
+.lateral {
+  padding: 18px 10px;
+  border-right: 1px solid var(--b);
+}
+.marca {
+  padding: 0 10px 16px;
+  font-weight: 700;
+  font-size: 16px;
+}
+.menu {
+  padding: 7px 10px;
+  border-radius: 4px;
+}
+.menu[data-ativo] {
+  font-weight: 600;
+}
+.conteudo {
+  padding: 18px 22px 24px;
+  min-width: 0;
+}
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.titulo {
+  font-size: 20px;
+  font-weight: 650;
+}
+.quadros {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.quadro {
+  padding: 14px 16px;
+  border: 1px solid var(--b);
+  border-radius: 6px;
+}
+.numero {
+  font-size: 28px;
+  font-weight: 650;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.grafico {
+  display: block;
+  width: 100%;
+  height: 96px;
+  margin-top: 8px;
+  overflow: visible;
+}
+.eixo {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+.tabela th,
+.tabela td {
+  padding: 9px 12px 9px 0;
+  border-bottom: 1px solid var(--b);
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.tabela th {
+  font-weight: 500;
+  font-size: 13px;
+}
+
+/* Produto */
+.produto {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  min-height: 520px;
+}
+.foto {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.foto svg {
+  width: min(100%, 300px);
+}
+.ficha {
+  padding: 30px 28px;
+  display: grid;
+  gap: 14px;
+  align-content: center;
+}
+.nomeProduto {
+  font-size: 28px;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.preco {
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+.campo {
+  padding: 8px 11px;
+  border: 1px solid var(--b);
+  border-radius: 4px;
+}
+.focado {
+  box-shadow: 0 0 0 2px var(--b);
+}
+.caixaAviso {
+  padding: 10px 12px;
+  border-radius: 4px;
+}
+.link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Celular */
+.palco {
+  display: grid;
+  place-items: center;
+  padding: 24px 12px;
+  min-height: 520px;
+}
+.aparelho {
+  width: 312px;
+  border: 1px solid var(--b);
+  border-radius: 26px;
+  overflow: hidden;
+}
+.barra {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 22px 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.cabeca {
+  padding: 14px 20px 18px;
+}
+.saldo {
+  font-size: 32px;
+  font-weight: 650;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.trilho {
+  height: 8px;
+  margin: 12px 0 6px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.cheio {
+  height: 100%;
+  width: 64%;
+}
+.folha {
+  padding: 16px 20px 14px;
+  border-top: 1px solid var(--b);
+}
+.lancamento {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--b);
+}
+.lancamento small {
+  display: block;
+  font-size: 12.5px;
+}
+.rodape {
+  display: grid;
+  gap: 8px;
+  padding: 4px 20px 20px;
+}
+
+@container (max-width: 560px) {
+  .painel,
+  .produto,
+  .quadros {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lateral {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    border-right: 0;
+    border-bottom: 1px solid var(--b);
+    overflow-x: auto;
+  }
+  .marca {
+    padding: 0 10px;
+  }
+  .conteudo {
+    padding: 16px;
+  }
+  .opcional {
+    display: none;
+  }
+}

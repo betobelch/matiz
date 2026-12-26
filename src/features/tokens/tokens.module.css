@@ -1,0 +1,83 @@
+.painel {
+  padding: 18px 20px 40px;
+}
+.explica {
+  max-width: 64ch;
+  margin: 4px 0 16px;
+  color: var(--tinta-2);
+}
+.rolagem {
+  overflow-x: auto;
+}
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+.tabela th,
+.tabela td {
+  padding: 6px 14px 6px 0;
+  border-top: 1px solid var(--linha);
+  text-align: left;
+  font-weight: 400;
+}
+.tabela thead th {
+  border-top: 0;
+  color: var(--tinta-2);
+  font-size: 13px;
+}
+.grupo th {
+  padding-top: 18px;
+  border-top: 0;
+  font-weight: 600;
+}
+.nome {
+  display: block;
+  font: 500 12px var(--mono);
+}
+.uso {
+  color: var(--tinta-2);
+  font-size: 13px;
+}
+.alvo {
+  background: var(--linha);
+}
+.valor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cor {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--linha-forte);
+}
+.valor select {
+  width: 148px;
+  height: 28px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--folha);
+  font: 500 12px var(--mono);
+}
+.hex {
+  font-size: 12px;
+  color: var(--tinta-2);
+}
+.valor .voltar {
+  min-height: 28px;
+  padding: 0 6px;
+}
+@media (max-width: 640px) {
+  .tabela th,
+  .tabela td {
+    padding-right: 8px;
+  }
+  .valor {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .valor select {
+    width: 102px;
+  }
+}
