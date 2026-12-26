@@ -1,0 +1,50 @@
+.linha {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 8px;
+  align-items: baseline;
+}
+.valor {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--tinta-2);
+}
+.controle {
+  grid-column: 1 / -1;
+  appearance: none;
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.controle::-webkit-slider-runnable-track {
+  height: 10px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--trilha, var(--linha));
+}
+.controle::-moz-range-track {
+  height: 8px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--trilha, var(--linha));
+}
+.controle::-webkit-slider-thumb {
+  appearance: none;
+  width: 10px;
+  height: 22px;
+  margin-top: -7px;
+  border: 1px solid var(--papel);
+  border-radius: var(--canto);
+  background: var(--tinta);
+}
+.controle::-moz-range-thumb {
+  width: 8px;
+  height: 20px;
+  border: 1px solid var(--papel);
+  border-radius: var(--canto);
+  background: var(--tinta);
+}

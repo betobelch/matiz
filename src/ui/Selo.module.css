@@ -1,0 +1,21 @@
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 1px 5px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--folha);
+  color: var(--tinta);
+  font: 500 11px/1.45 var(--mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.falha {
+  border-style: dashed;
+  border-color: var(--tinta);
+}
+.nivel {
+  padding-left: 5px;
+  border-left: 1px solid var(--linha);
+}
