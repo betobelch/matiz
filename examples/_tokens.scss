@@ -1,0 +1,157 @@
+// Ateliê Jabuticaba. Gerado pelo Matiz.
+@use 'sass:map';
+
+$primaria-50: #FFF2F8;
+$primaria-100: #F3D2E0;
+$primaria-200: #E2B2C7;
+$primaria-300: #D094AF;
+$primaria-400: #BD7797;
+$primaria-500: #A85A80;
+$primaria-600: #923F69;
+$primaria-700: #7A2553;
+$primaria-800: #5F163E;
+$primaria-900: #410E2A;
+$primaria-950: #240817;
+$secundaria-50: #EEFAF9;
+$secundaria-100: #C9E5E3;
+$secundaria-200: #A6D0CE;
+$secundaria-300: #84BAB8;
+$secundaria-400: #62A5A3;
+$secundaria-500: #41908D;
+$secundaria-600: #1F7A78;
+$secundaria-700: #02605F;
+$secundaria-800: #004746;
+$secundaria-900: #002F2E;
+$secundaria-950: #001818;
+$neutra-50: #F8F6F7;
+$neutra-100: #DDDADB;
+$neutra-200: #C3BEC0;
+$neutra-300: #A9A3A5;
+$neutra-400: #8F888B;
+$neutra-500: #776F72;
+$neutra-600: #625B5E;
+$neutra-700: #4D474A;
+$neutra-800: #3A3537;
+$neutra-900: #272325;
+$neutra-950: #151314;
+$sucesso-50: #EFFAF3;
+$sucesso-100: #CBE7D6;
+$sucesso-200: #A9D4BA;
+$sucesso-300: #88C09F;
+$sucesso-400: #69AC86;
+$sucesso-500: #4E976F;
+$sucesso-600: #377C58;
+$sucesso-700: #256243;
+$sucesso-800: #16482F;
+$sucesso-900: #0A301D;
+$sucesso-950: #03190D;
+$alerta-50: #FFF4E8;
+$alerta-100: #F9D5B0;
+$alerta-200: #EEB67B;
+$alerta-300: #DD9848;
+$alerta-400: #C87C09;
+$alerta-500: #AD6600;
+$alerta-600: #915100;
+$alerta-700: #743E00;
+$alerta-800: #592C00;
+$alerta-900: #3E1C00;
+$alerta-950: #240D00;
+$erro-50: #FFF0EF;
+$erro-100: #FFCDCC;
+$erro-200: #FCAAAA;
+$erro-300: #EF888A;
+$erro-400: #DF676C;
+$erro-500: #CB4550;
+$erro-600: #B42237;
+$erro-700: #940725;
+$erro-800: #720018;
+$erro-900: #4F000E;
+$erro-950: #2D0106;
+$informacao-50: #EFF8FF;
+$informacao-100: #CEE1FB;
+$informacao-200: #ADCAF2;
+$informacao-300: #8FB3E6;
+$informacao-400: #729CD7;
+$informacao-500: #5785C7;
+$informacao-600: #3E6FB3;
+$informacao-700: #2A5692;
+$informacao-800: #1A3E6F;
+$informacao-900: #0E284B;
+$informacao-950: #051429;
+
+$tema-claro: (
+  'fundo': $neutra-50,
+  'superficie': #FFFFFF,
+  'borda': $neutra-100,
+  'borda-controle': $neutra-400,
+  'texto-principal': $neutra-900,
+  'texto-secundario': $neutra-500,
+  'acao': $primaria-700,
+  'acao-hover': $primaria-800,
+  'acao-ativa': $primaria-900,
+  'texto-sobre-acao': #FFFFFF,
+  'acao-suave': $primaria-50,
+  'acao-texto': $primaria-600,
+  'foco': $primaria-700,
+  'desabilitado-fundo': $neutra-100,
+  'desabilitado-texto': $neutra-400,
+  'destaque': $secundaria-600,
+  'sucesso': $sucesso-500,
+  'sucesso-fundo': $sucesso-50,
+  'sucesso-texto': $sucesso-600,
+  'alerta': $alerta-400,
+  'alerta-fundo': $alerta-50,
+  'alerta-texto': $alerta-600,
+  'erro': $erro-600,
+  'erro-fundo': $erro-50,
+  'erro-texto': $erro-600,
+  'informacao': $informacao-700,
+  'informacao-fundo': $informacao-50,
+  'informacao-texto': $informacao-600,
+);
+
+$tema-escuro: (
+  'fundo': $neutra-950,
+  'superficie': $neutra-900,
+  'borda': $neutra-800,
+  'borda-controle': $neutra-500,
+  'texto-principal': $neutra-100,
+  'texto-secundario': $neutra-200,
+  'acao': $primaria-500,
+  'acao-hover': $primaria-600,
+  'acao-ativa': $primaria-700,
+  'texto-sobre-acao': #FFFFFF,
+  'acao-suave': $primaria-900,
+  'acao-texto': $primaria-200,
+  'foco': $primaria-500,
+  'desabilitado-fundo': $neutra-800,
+  'desabilitado-texto': $neutra-500,
+  'destaque': $secundaria-600,
+  'sucesso': $sucesso-400,
+  'sucesso-fundo': $sucesso-900,
+  'sucesso-texto': $sucesso-200,
+  'alerta': $alerta-400,
+  'alerta-fundo': $alerta-900,
+  'alerta-texto': $alerta-200,
+  'erro': $erro-500,
+  'erro-fundo': $erro-900,
+  'erro-texto': $erro-200,
+  'informacao': $informacao-600,
+  'informacao-fundo': $informacao-900,
+  'informacao-texto': $informacao-200,
+);
+
+/// Cor de um token: color: token('texto-principal');
+@function token($nome, $tema: $tema-claro) {
+  @if not map.has-key($tema, $nome) {
+    @error 'Token desconhecido: #{$nome}';
+  }
+  @return map.get($tema, $nome);
+}
+
+/// Publica os tokens como variáveis CSS: :root { @include tokens($tema-claro); }
+@mixin tokens($tema) {
+  @each $nome, $cor in $tema {
+    --#{$nome}: #{$cor};
+  }
+}
