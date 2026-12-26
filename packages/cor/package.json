@@ -1,0 +1,10 @@
+{
+  "name": "@matiz/cor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Matemática de cor do Matiz: sem React, sem DOM, sem dependências.",
+  "exports": "./src/index.ts",
+  "sideEffects": false
+}

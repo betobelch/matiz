@@ -1,0 +1,9 @@
+dist
+dist-perf
+storybook-static
+coverage
+playwright-report
+test-results
+examples
+package-lock.json
+src/features/exportacao/fixtures
