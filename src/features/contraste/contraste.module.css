@@ -1,0 +1,226 @@
+.secao {
+  padding: 18px 20px 28px;
+  border-bottom: 1px solid var(--linha);
+}
+.secao > h2 {
+  margin-bottom: 4px;
+}
+.explica {
+  max-width: 64ch;
+  margin-bottom: 14px;
+  color: var(--tinta-2);
+}
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px 14px;
+  margin-bottom: 12px;
+}
+.campo {
+  display: grid;
+  gap: 4px;
+}
+.lista {
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--canto);
+  background: var(--folha);
+}
+.rolagem {
+  overflow-x: auto;
+}
+.matriz {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.matriz th {
+  padding: 4px;
+  font: 500 11px var(--mono);
+  color: var(--tinta-2);
+  text-align: center;
+}
+.matriz td {
+  padding: 1px;
+}
+.matriz tr > :first-child {
+  width: 40px;
+}
+.celula {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
+  background: var(--folha);
+  font: 500 11px/1.3 var(--mono);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+}
+.celula:hover {
+  border-color: var(--linha-forte);
+}
+.celula[aria-pressed='true'] {
+  border-color: var(--tinta);
+  box-shadow: inset 0 0 0 1px var(--tinta);
+}
+.exemplo {
+  display: block;
+  height: 24px;
+  margin: 1px;
+  font: 600 13px/24px var(--texto);
+}
+.numero {
+  display: block;
+  padding: 3px 0 4px;
+}
+.nivel {
+  display: block;
+  color: var(--tinta-2);
+  font-weight: 400;
+}
+.reprova .numero,
+.reprova .nivel {
+  color: var(--tinta-2);
+  font-weight: 400;
+}
+.detalhe {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) 2fr;
+  gap: 16px;
+  margin-top: 14px;
+}
+.placa {
+  padding: 14px 16px;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
+}
+.placa strong {
+  display: block;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+.dados {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 5px 14px;
+  align-content: start;
+  align-items: baseline;
+}
+.dados dt {
+  color: var(--tinta-2);
+}
+.resumo {
+  border-collapse: collapse;
+}
+.resumo th {
+  padding: 5px 10px 5px 0;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+}
+.resumo thead th {
+  padding: 4px 6px;
+  text-align: center;
+  font-size: 13px;
+}
+.resumo td {
+  padding: 1px;
+}
+.resumo button {
+  min-width: 74px;
+  width: 100%;
+  height: 30px;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
+  background: var(--folha);
+  font: 500 12px var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.resumo button:hover,
+.resumo button[aria-pressed='true'] {
+  border-color: var(--tinta);
+}
+.pares {
+  width: 100%;
+  border-collapse: collapse;
+}
+.pares th,
+.pares td {
+  padding: 7px 14px 7px 0;
+  border-top: 1px solid var(--linha);
+  text-align: left;
+  vertical-align: middle;
+  font-weight: 400;
+}
+.pares thead th {
+  border-top: 0;
+  color: var(--tinta-2);
+  font-size: 13px;
+}
+.par {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.dupla {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 24px;
+  border: 1px solid var(--linha);
+  font-weight: 600;
+  font-size: 13px;
+}
+.lc {
+  color: var(--tinta-2);
+  font-size: 11px;
+}
+.fichas {
+  display: grid;
+  grid-template-columns: auto repeat(4, minmax(56px, 1fr)) minmax(200px, 2fr);
+  gap: 1px 12px;
+  align-items: center;
+}
+.fichas > .linhaFicha {
+  display: contents;
+}
+.fichas .cor {
+  height: 34px;
+}
+.fichas .cabeca {
+  font-size: 13px;
+  color: var(--tinta-2);
+  padding-bottom: 4px;
+}
+.fichas .texto {
+  font-size: 13px;
+}
+@media (max-width: 640px) {
+  .pares th,
+  .pares td {
+    padding-right: 10px;
+  }
+  .par {
+    flex-wrap: wrap;
+    max-width: 124px;
+  }
+  .detalhe {
+    grid-template-columns: 1fr;
+  }
+  .fichas {
+    grid-template-columns: auto repeat(4, minmax(30px, 1fr));
+    gap: 1px 8px;
+  }
+  .fichas .texto,
+  .fichas .cabeca:last-child {
+    grid-column: 1 / -1;
+    padding-bottom: 10px;
+  }
+}
